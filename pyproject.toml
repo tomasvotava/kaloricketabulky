@@ -20,7 +20,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "httpx>=0.28.1,<0.29",
+    "httpx>=0.28.1,<0.30",
     "pydantic>=2.10.6,<3",
     "env-proxy>=1.1.1,<2",
     "python-dotenv>=1.0.1,<2",
